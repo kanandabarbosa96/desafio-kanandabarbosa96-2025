@@ -1,0 +1,13 @@
+{
+  "name": "desafio-kanandabarbosa96-2025",
+  "version": "1.0.0",
+  "description": "",
+  "main": "abrigo-animais.js",
+  "type": "module",
+  "scripts": {
+    "start": "node abrigo-animais.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
